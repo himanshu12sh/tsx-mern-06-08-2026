@@ -213,3 +213,12 @@ Create a .env.local file in the root directory:
 env
 NEXT_PUBLIC_API_URL=https://swapi.info/api
 
+![Screenshot 1](./public/1.png)
+
+![Screenshot 2](./public/2.png)
+
+![Screenshot 3](./public/3.png)
+
+![Screenshot 4](./public/4.png)
+
+![Screenshot 5](./public/5.png)
